@@ -1,0 +1,11 @@
+{
+  "owner": "orchestrator",
+  "subject": "example-subject",
+  "phase": {
+    "name": "phase2",
+    "status": "running"
+  },
+  "gate": {
+    "threshold_met": true
+  }
+}

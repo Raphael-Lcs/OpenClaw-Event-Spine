@@ -1,0 +1,18 @@
+{
+  "owner": "orchestrator",
+  "subject": "example-subject",
+  "run": {
+    "kind": "next_stage_run",
+    "status": "completed",
+    "lifecycle": {
+      "status": "completed",
+      "idempotency_key": "example-run-v1",
+      "history": [
+        {"status": "ready"},
+        {"status": "accepted"},
+        {"status": "consumed"},
+        {"status": "completed"}
+      ]
+    }
+  }
+}

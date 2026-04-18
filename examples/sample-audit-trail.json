@@ -1,0 +1,12 @@
+{
+  "owner": "orchestrator",
+  "subject": "example-subject",
+  "audit": {
+    "lifecycle": {
+      "status": "completed"
+    },
+    "replay_protection": {
+      "highest_status": "completed"
+    }
+  }
+}
